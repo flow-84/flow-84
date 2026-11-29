@@ -3,14 +3,14 @@
 <text x="16" y="28" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ff00e5">Meistgenutzte Sprachen</text>
 <clipPath id="clip"><rect x="16" y="42" width="448" height="14" rx="7"/></clipPath>
 <g clip-path="url(#clip)">
-<rect x="16.00" y="42" width="315.95" height="14" fill="#3178c6"/>
-<rect x="331.35" y="42" width="60.20" height="14" fill="#3572A5"/>
-<rect x="390.95" y="42" width="31.20" height="14" fill="#f1e05a"/>
-<rect x="421.55" y="42" width="13.90" height="14" fill="#89e051"/>
-<rect x="434.85" y="42" width="9.77" height="14" fill="#e34c26"/>
-<rect x="444.03" y="42" width="5.89" height="14" fill="#fcb32c"/>
-<rect x="449.32" y="42" width="3.57" height="14" fill="#563d7c"/>
-<rect x="452.29" y="42" width="3.55" height="14" fill="#00ADD8"/>
+<rect x="16.00" y="42" width="316.19" height="14" fill="#3178c6"/>
+<rect x="331.59" y="42" width="60.24" height="14" fill="#3572A5"/>
+<rect x="391.23" y="42" width="31.14" height="14" fill="#f1e05a"/>
+<rect x="421.77" y="42" width="13.67" height="14" fill="#89e051"/>
+<rect x="434.84" y="42" width="9.78" height="14" fill="#e34c26"/>
+<rect x="444.02" y="42" width="5.89" height="14" fill="#fcb32c"/>
+<rect x="449.31" y="42" width="3.57" height="14" fill="#563d7c"/>
+<rect x="452.28" y="42" width="3.55" height="14" fill="#00ADD8"/>
 <rect x="455.23" y="42" width="9.37" height="14" fill="#6b7280"/>
 </g>
 <circle cx="22.0" cy="74.0" r="5" fill="#3178c6"/>
@@ -20,7 +20,7 @@
 <circle cx="22.0" cy="98.0" r="5" fill="#f1e05a"/>
 <text x="34.0" y="102.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">JavaScript</tspan> <tspan fill="#b9a7d6">6.8%</tspan></text>
 <circle cx="246.0" cy="98.0" r="5" fill="#89e051"/>
-<text x="258.0" y="102.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">Shell</tspan> <tspan fill="#b9a7d6">3.0%</tspan></text>
+<text x="258.0" y="102.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">Shell</tspan> <tspan fill="#b9a7d6">2.9%</tspan></text>
 <circle cx="22.0" cy="122.0" r="5" fill="#e34c26"/>
 <text x="34.0" y="126.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">HTML</tspan> <tspan fill="#b9a7d6">2.0%</tspan></text>
 <circle cx="246.0" cy="122.0" r="5" fill="#fcb32c"/>
