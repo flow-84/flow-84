@@ -3,20 +3,20 @@
 <text x="16" y="28" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ff00e5">Meistgenutzte Sprachen</text>
 <clipPath id="clip"><rect x="16" y="42" width="448" height="14" rx="7"/></clipPath>
 <g clip-path="url(#clip)">
-<rect x="16.00" y="42" width="316.23" height="14" fill="#3178c6"/>
-<rect x="331.63" y="42" width="59.99" height="14" fill="#3572A5"/>
-<rect x="391.02" y="42" width="31.47" height="14" fill="#f1e05a"/>
-<rect x="421.89" y="42" width="14.07" height="14" fill="#89e051"/>
-<rect x="435.36" y="42" width="9.59" height="14" fill="#e34c26"/>
-<rect x="444.34" y="42" width="5.78" height="14" fill="#fcb32c"/>
-<rect x="449.52" y="42" width="3.51" height="14" fill="#563d7c"/>
-<rect x="452.43" y="42" width="3.48" height="14" fill="#00ADD8"/>
-<rect x="455.31" y="42" width="9.29" height="14" fill="#6b7280"/>
+<rect x="16.00" y="42" width="316.39" height="14" fill="#3178c6"/>
+<rect x="331.79" y="42" width="59.91" height="14" fill="#3572A5"/>
+<rect x="391.10" y="42" width="31.41" height="14" fill="#f1e05a"/>
+<rect x="421.91" y="42" width="14.10" height="14" fill="#89e051"/>
+<rect x="435.41" y="42" width="9.56" height="14" fill="#e34c26"/>
+<rect x="444.38" y="42" width="5.76" height="14" fill="#fcb32c"/>
+<rect x="449.54" y="42" width="3.50" height="14" fill="#563d7c"/>
+<rect x="452.44" y="42" width="3.48" height="14" fill="#00ADD8"/>
+<rect x="455.32" y="42" width="9.28" height="14" fill="#6b7280"/>
 </g>
 <circle cx="22.0" cy="74.0" r="5" fill="#3178c6"/>
 <text x="34.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">TypeScript</tspan> <tspan fill="#b9a7d6">70.5%</tspan></text>
 <circle cx="246.0" cy="74.0" r="5" fill="#3572A5"/>
-<text x="258.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">Python</tspan> <tspan fill="#b9a7d6">13.3%</tspan></text>
+<text x="258.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">Python</tspan> <tspan fill="#b9a7d6">13.2%</tspan></text>
 <circle cx="22.0" cy="98.0" r="5" fill="#f1e05a"/>
 <text x="34.0" y="102.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">JavaScript</tspan> <tspan fill="#b9a7d6">6.9%</tspan></text>
 <circle cx="246.0" cy="98.0" r="5" fill="#89e051"/>
