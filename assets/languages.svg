@@ -3,15 +3,15 @@
 <text x="16" y="28" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ff00e5">Meistgenutzte Sprachen</text>
 <clipPath id="clip"><rect x="16" y="42" width="448" height="14" rx="7"/></clipPath>
 <g clip-path="url(#clip)">
-<rect x="16.00" y="42" width="316.58" height="14" fill="#3178c6"/>
-<rect x="331.98" y="42" width="59.81" height="14" fill="#3572A5"/>
-<rect x="391.20" y="42" width="31.37" height="14" fill="#f1e05a"/>
-<rect x="421.97" y="42" width="14.10" height="14" fill="#89e051"/>
-<rect x="435.47" y="42" width="9.55" height="14" fill="#e34c26"/>
-<rect x="444.42" y="42" width="5.75" height="14" fill="#fcb32c"/>
-<rect x="449.57" y="42" width="3.49" height="14" fill="#563d7c"/>
-<rect x="452.46" y="42" width="3.47" height="14" fill="#00ADD8"/>
-<rect x="455.33" y="42" width="9.27" height="14" fill="#6b7280"/>
+<rect x="16.00" y="42" width="316.48" height="14" fill="#3178c6"/>
+<rect x="331.88" y="42" width="59.81" height="14" fill="#3572A5"/>
+<rect x="391.09" y="42" width="31.52" height="14" fill="#f1e05a"/>
+<rect x="422.00" y="42" width="14.09" height="14" fill="#89e051"/>
+<rect x="435.50" y="42" width="9.54" height="14" fill="#e34c26"/>
+<rect x="444.43" y="42" width="5.75" height="14" fill="#fcb32c"/>
+<rect x="449.58" y="42" width="3.49" height="14" fill="#563d7c"/>
+<rect x="452.47" y="42" width="3.47" height="14" fill="#00ADD8"/>
+<rect x="455.34" y="42" width="9.26" height="14" fill="#6b7280"/>
 </g>
 <circle cx="22.0" cy="74.0" r="5" fill="#3178c6"/>
 <text x="34.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">TypeScript</tspan> <tspan fill="#b9a7d6">70.5%</tspan></text>
@@ -24,7 +24,7 @@
 <circle cx="22.0" cy="122.0" r="5" fill="#e34c26"/>
 <text x="34.0" y="126.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">HTML</tspan> <tspan fill="#b9a7d6">2.0%</tspan></text>
 <circle cx="246.0" cy="122.0" r="5" fill="#fcb32c"/>
-<text x="258.0" y="126.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">MDX</tspan> <tspan fill="#b9a7d6">1.2%</tspan></text>
+<text x="258.0" y="126.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">MDX</tspan> <tspan fill="#b9a7d6">1.1%</tspan></text>
 <circle cx="22.0" cy="146.0" r="5" fill="#563d7c"/>
 <text x="34.0" y="150.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">CSS</tspan> <tspan fill="#b9a7d6">0.6%</tspan></text>
 <circle cx="246.0" cy="146.0" r="5" fill="#00ADD8"/>
