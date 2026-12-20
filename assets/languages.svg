@@ -3,18 +3,18 @@
 <text x="16" y="28" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ff00e5">Meistgenutzte Sprachen</text>
 <clipPath id="clip"><rect x="16" y="42" width="448" height="14" rx="7"/></clipPath>
 <g clip-path="url(#clip)">
-<rect x="16.00" y="42" width="314.41" height="14" fill="#3178c6"/>
-<rect x="329.81" y="42" width="59.29" height="14" fill="#3572A5"/>
-<rect x="388.50" y="42" width="32.18" height="14" fill="#f1e05a"/>
-<rect x="420.07" y="42" width="14.14" height="14" fill="#89e051"/>
-<rect x="433.61" y="42" width="10.32" height="14" fill="#e34c26"/>
-<rect x="443.33" y="42" width="5.66" height="14" fill="#fcb32c"/>
-<rect x="448.39" y="42" width="3.59" height="14" fill="#563d7c"/>
-<rect x="451.38" y="42" width="3.42" height="14" fill="#00ADD8"/>
+<rect x="16.00" y="42" width="314.49" height="14" fill="#3178c6"/>
+<rect x="329.89" y="42" width="59.26" height="14" fill="#3572A5"/>
+<rect x="388.55" y="42" width="32.16" height="14" fill="#f1e05a"/>
+<rect x="420.10" y="42" width="14.13" height="14" fill="#89e051"/>
+<rect x="433.63" y="42" width="10.31" height="14" fill="#e34c26"/>
+<rect x="443.34" y="42" width="5.66" height="14" fill="#fcb32c"/>
+<rect x="448.40" y="42" width="3.59" height="14" fill="#563d7c"/>
+<rect x="451.39" y="42" width="3.42" height="14" fill="#00ADD8"/>
 <rect x="454.20" y="42" width="10.40" height="14" fill="#6b7280"/>
 </g>
 <circle cx="22.0" cy="74.0" r="5" fill="#3178c6"/>
-<text x="34.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">TypeScript</tspan> <tspan fill="#b9a7d6">70.0%</tspan></text>
+<text x="34.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">TypeScript</tspan> <tspan fill="#b9a7d6">70.1%</tspan></text>
 <circle cx="246.0" cy="74.0" r="5" fill="#3572A5"/>
 <text x="258.0" y="78.0" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#00f0ff"><tspan font-weight="600">Python</tspan> <tspan fill="#b9a7d6">13.1%</tspan></text>
 <circle cx="22.0" cy="98.0" r="5" fill="#f1e05a"/>
