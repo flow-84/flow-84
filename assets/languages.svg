@@ -3,14 +3,14 @@
 <text x="16" y="28" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ff00e5">Meistgenutzte Sprachen</text>
 <clipPath id="clip"><rect x="16" y="42" width="448" height="14" rx="7"/></clipPath>
 <g clip-path="url(#clip)">
-<rect x="16.00" y="42" width="315.10" height="14" fill="#3178c6"/>
-<rect x="330.50" y="42" width="58.97" height="14" fill="#3572A5"/>
-<rect x="388.87" y="42" width="32.04" height="14" fill="#f1e05a"/>
-<rect x="420.31" y="42" width="14.07" height="14" fill="#89e051"/>
-<rect x="433.78" y="42" width="10.26" height="14" fill="#e34c26"/>
-<rect x="443.44" y="42" width="5.63" height="14" fill="#fcb32c"/>
-<rect x="448.47" y="42" width="3.58" height="14" fill="#563d7c"/>
-<rect x="451.45" y="42" width="3.40" height="14" fill="#00ADD8"/>
+<rect x="16.00" y="42" width="315.22" height="14" fill="#3178c6"/>
+<rect x="330.62" y="42" width="58.90" height="14" fill="#3572A5"/>
+<rect x="388.92" y="42" width="32.00" height="14" fill="#f1e05a"/>
+<rect x="420.32" y="42" width="14.10" height="14" fill="#89e051"/>
+<rect x="433.82" y="42" width="10.25" height="14" fill="#e34c26"/>
+<rect x="443.46" y="42" width="5.62" height="14" fill="#fcb32c"/>
+<rect x="448.49" y="42" width="3.57" height="14" fill="#563d7c"/>
+<rect x="451.46" y="42" width="3.40" height="14" fill="#00ADD8"/>
 <rect x="454.25" y="42" width="10.35" height="14" fill="#6b7280"/>
 </g>
 <circle cx="22.0" cy="74.0" r="5" fill="#3178c6"/>
